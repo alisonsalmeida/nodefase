@@ -1,0 +1,53 @@
+{
+  "name": "nodefase",
+  "version": "0.1.0",
+  "description": "Fast Asynchronous MicroService Environment for Node.js, compatible with aiofase",
+  "main": "index.js",
+  "bin": {
+    "nodefase": "./server.js"
+  },
+  "scripts": {
+    "server": "node server.js",
+    "commit": "cz",
+    "release": "standard-version"
+  },
+  "config": {
+    "commitizen": {
+      "path": "cz-conventional-changelog"
+    }
+  },
+  "files": [
+    "index.js",
+    "microservice.js",
+    "server.js",
+    "examples/"
+  ],
+  "keywords": [
+    "microservice",
+    "zmq",
+    "zeromq",
+    "async"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alisonsalmeida/nodefase.git"
+  },
+  "homepage": "https://github.com/alisonsalmeida/nodefase#readme",
+  "bugs": {
+    "url": "https://github.com/alisonsalmeida/nodefase/issues"
+  },
+  "author": "alisonsalmeida <wsalisonxp@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "zeromq": "^5.3.1"
+  },
+  "devDependencies": {
+    "commitizen": "^4.3.1",
+    "cz-conventional-changelog": "^3.3.0",
+    "standard-version": "^9.5.0"
+  }
+}
